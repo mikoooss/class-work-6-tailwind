@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Coffee Masters</title>
+</head>
+<body>
+    <h1 class="bg-amber-900 text-white w-full h-14 flex items-center justify-center text-2xl font-semibold">Coffee Masters</h1>
+    <div class="flex flex-col justify-center items-center">
+        <div class="grid grid-rows-2 grid-cols-4 gap-5 w-full p-10">
+            <div class="row-start-1 row-end-3 col-start-1 col-end-3">
+                <div class="flex flex-col bg-orange-100 p-5 gap-2 h-[420px] justify-evenly">
+                    <h1 class="text-amber-700 font-medium">ITEMS</h1>
+                    <div class="flex flex-row justify-between font-bold">
+                        <h2>1x</h2>
+                        <h2 class="pr-96">Cappucino</h2>
+                        <h2>$6.00</h2>
+                    </div>
+                    <h2 class="pl-24 text-amber-700">Light Foam</h2>
+                    <hr class="border-amber-700 opacity-30" >
+                    <div class="flex flex-row justify-between font-bold">
+                        <h2>1x</h2>
+                        <h2 class="pr-96">Cappucino</h2>
+                        <h2>$7.90</h2>
+                    </div>
+                    <h2 class="pl-24 text-amber-700">Almond Milk</h2>
+                    <h2 class="pl-24 text-amber-700">Double Espresso Shot</h2>
+                    <hr class="border-amber-700 opacity-30">
+                    <div class="flex flex-row justify-between font-bold">
+                        <h2>1x</h2>
+                        <h2 class="pr-96">Croissant</h2>
+                        <h2>$5.37</h2>
+                    </div>
+                    <h2 class="pl-24 text-amber-700" >Butter</h2>
+                </div>
+            </div>
+            <div class="row-start-1 row-end-2 col-start-3 col-end-5 bg-orange-100 p-5 flex flex-col justify-evenly">
+                <h1 class="text-amber-700 font-medium">NAME</h1>
+                <input type="text" placeholder="Name for order" class="w-full rounded-full p-2 pl-5 border border-amber-700">
+            </div>
+            <div class="row-start-2 row-end-3 col-start-3 col-end-5 bg-orange-100 p-5 flex flex-col justify-evenly h-[200px]">
+                <h1 class="text-amber-700 font-medium">PAYMENT</h1>
+                <input type="text" placeholder="Card number" class="w-full rounded-full p-2 pl-5 border border-amber-700">
+                <input type="text" placeholder="CCV number" class="w-60 rounded-full p-2 pl-5 border border-amber-700">
+            </div>
+        </div>
+    </div>
+        <div class="flex flex-col justify-center items-center gap-2 font-medium">
+            <div class="flex flex-row justify-evenly items-center">
+                <h1 class="">Subtotal:</h1>
+                <span>$19.27</span>
+            </div>
+            <div class="flex flex-row">
+                <h1>Tax:</h1>
+                <span>$0.96</span>
+            </div>
+            <div class="flex flex-row font-bold">
+                <h1>Total:</h1>
+                <span>$20.23</span>
+            </div>
+        </div>
+        <div class="flex justify-center items-center p-10">
+            <button class="text-lg font-medium bg-orange-200 w-full rounded-full p-1">Place order</button>
+        </div>
+    </div>
+</body>
+</html>
